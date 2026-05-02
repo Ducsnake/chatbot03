@@ -1,0 +1,2 @@
+from my_square import ChuviHinhvuong,Dien_tich_hinh_vuong
+from my_Triange import is_TamGiac,Chuvitamgiac,S_TamGiac
