@@ -1,0 +1,4 @@
+﻿date,invoice_no,customer_id,product_id,product_name,category,quantity,unit_price,discount,store_id
+2023-01-01,INV001,CUST001,P001,Laptop Dell XPS,Electronics,1,1200.0,100,S001
+2023-01-01,INV002,CUST002,P005,Nike Air Max,Footwear,2,120.0,0,S002
+2023-01-01,INV003,CUST001,P002,Samsung TV,Electronics,1,800.0,50,S001

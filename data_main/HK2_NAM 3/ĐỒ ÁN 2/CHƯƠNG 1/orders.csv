@@ -1,0 +1,3 @@
+order_id,customer_id,order_date,total_amount
+ORD001,CUST001,2023-01-01,1500
+ORD002,CUST002,2023-01-02,800

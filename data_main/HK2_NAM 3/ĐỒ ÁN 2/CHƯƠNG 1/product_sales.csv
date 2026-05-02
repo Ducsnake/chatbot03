@@ -1,0 +1,4 @@
+date,store,product,category,sales_amount,customer_segment
+2023-01,Store A,Product X,Category 1,1000,Regular
+2023-01,Store B,Product Y,Category 2,1500,VIP
+2023-02,Store A,Product Z,Category 1,800,Regular

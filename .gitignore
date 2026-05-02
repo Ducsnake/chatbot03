@@ -1,0 +1,112 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Database files
+db.sqlite3
+db.sqlite3-journal
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Tool caches
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+.pixi/
+.pdm-python
+.pdm-build/
+.abstra/
+.cursorignore
+.cursorindexingignore
+
+# Editors
+.vscode/
+
+# Project runtime artifacts
+logs/*.log
+data/chat_history/*
+!data/chat_history/.gitkeep
+vectorstore/faiss_index/
+tmp*/
+
+# Local model caches and large weights
+models/embedding/bge-finetuned/.cache/
+models/embedding/bge-finetuned/model.safetensors
+models/embedding/bge-finetuned/pytorch_model.bin
+models/embedding/bge-finetuned/onnx/model.onnx
+
+# Embedded repositories
+**/.git/
+data_main/ĐỀ CƯƠNG ÔN TẬP HK2 N1 KHUD/THỰC TẬP LẬP TRÌNH CƠ BẢN/
+
+# Large course artifacts that exceed GitHub blob limits
+data_main/**/bao_cao_minIO_Hang_024.zip
+data_main/**/minio.exe
+data_main/**/mc.exe

@@ -1,0 +1,4 @@
+﻿student_id,class,subject,midterm_score,final_score,attendance,homework_submitted
+ST001,10A,Math,8.5,9.0,45,10
+ST002,10A,Physics,7.5,8.0,42,8
+ST003,10B,Math,9.0,8.5,48,12
